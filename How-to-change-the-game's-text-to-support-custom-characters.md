@@ -30,7 +30,7 @@ Step 3: Replace all instances of the name of the character you want to replace, 
 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/883237014651170856/Screen_Shot_2021-09-03_at_2.11.44_AM.png" width="675">
-<p align="center"><sub><i>Lines 4557 - 4582: Character descriptions for all characters.</i>
+<p align="center"><sub><i>Lines 4557 - 4582: Character descriptions for all playable characters.</i>
 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/883237019701100574/Screen_Shot_2021-09-03_at_2.13.04_AM.png" width="175">
