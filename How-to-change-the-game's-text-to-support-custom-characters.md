@@ -36,6 +36,10 @@ Step 3: Replace all instances of the name of the character you want to replace, 
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/883237019701100574/Screen_Shot_2021-09-03_at_2.13.04_AM.png" width="175">
 <p align="center"><sub><i>Lines 5182 - 5207: Character names. You can also change the names of the NPCs (Gumdrops, Healie, and Lakitu) and the Guest Miis by changing Lines 5208 - 5216.</i>
 
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/883237027850629160/Screen_Shot_2021-09-03_at_2.13.20_AM.png" width="175">
+<p align="center"><sub><i>Lines 5182 - 5207: Personality names that reference playable characters.</i>
+
 
 ## Changing Dialogue
 
