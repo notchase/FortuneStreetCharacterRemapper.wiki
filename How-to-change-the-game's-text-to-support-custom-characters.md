@@ -53,7 +53,7 @@ Not every line references who the character is speaking to by name. Many charact
 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/883540238511783956/character_id_order_3.png" width="275">
-<p align="center"><sub><i>Lines 5182 - 5207: Character IDs, in ID order. This is NOT the same as the order in which you will find the text files for each character.</i>
+<p align="center"><sub><i>Character IDs, in ID order. This is NOT the same as the order in which you will find the text files for each character.</i>
 
 ## Lines that reference other characters:
 
